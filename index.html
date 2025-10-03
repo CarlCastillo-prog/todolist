@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>To-Do List Tracker</h1>
+    <div class="container">
+        <div class="date-picker" id="date-picker">
+            <input type="date" id="date">
+        </div>
+        <div class="task-section">
+            <div class="add-task">
+                <input type="text" id="task-input" placeholder="Add a new task...">
+                <button id="add-btn">Add Task</button>
+            </div>
+            <div class="my-task-label">My Tasks:</div>
+            <ul class="task-list" id="task-list"></ul>
+        </div>
+        <div class="progress-bar-container" id="progress-bar-container">
+            <span class="progress-label">Progress:</span>
+            <div class="progress-bar" id="progress-bar">
+                <div class="progress-bar-inner" id="progress-bar-inner"></div>
+            </div>
+            <span id="progress-percent">0%</span>
+        </div>
+    </div>
+
+    <script src="progress.js"></script>
+</body>
+</html>
